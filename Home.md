@@ -6,6 +6,14 @@ Welcome to the RallyUP wiki!
 
 # Members
 ***
+| Name           | CCID    |
+|--------------------------|
+|Marcus Kim      |marcus5  |
+|Chidinma Amogu  |amogu    |
+|Chih-Hung Wu    |chihhung |
+|Isla Medina     |ismedina |
+|Kaye Maranan    |kayecryz |
+|Reimark Ronabio |ronabio  | 
 
 # Meeting Minutes
 ***
