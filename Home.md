@@ -18,6 +18,7 @@ Welcome to the RallyUP wiki!
 
 # Meeting Minutes
 ***
+
 ## Feb 6, 2024
 ***
 Participants [Kaye Maranan] [Marcus Kim] [Chih-Hung Wu] [Chidinma Amogu] [Reimark Ronabio] [Isla Medina]
