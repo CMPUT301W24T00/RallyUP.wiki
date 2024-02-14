@@ -19,7 +19,7 @@ Welcome to the RallyUP wiki!
 # Meeting Minutes
 ***
 
-## Feb 6, 2024
+## Feb 6, 2024 (Kaye)
 ***
 Participants [Kaye Maranan] [Marcus Kim] [Chih-Hung Wu] [Chidinma Amogu] [Reimark Ronabio] [Isla Medina]
 
@@ -29,7 +29,7 @@ Project Part 2  → Backlog: kanban and to do items, each card has a unique item
 
 To Dos  → is it necessary to include UML and if students have learned user stories: TA  → 50% of each task part should be done by each members  → Chidinma, Isla, Kaye: UI mockup + storyboard sequence  → Marcus (backup: Chih, Reimark): Backlog  → Chih, Reimark: CRC
 
-## Feb 13, 2024
+## Feb 13, 2024 (Reimark)
 ***
 Participants [Kaye Maranan] [Marcus Kim] [Chih-Hung Wu] [Chidinma Amogu] [Reimark Ronabio] [Isla Medina]
 
