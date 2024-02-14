@@ -29,9 +29,13 @@ Project Part 2  → Backlog: kanban and to do items, each card has a unique item
 
 To Dos  → is it necessary to include UML and if students have learned user stories: TA  → 50% of each task part should be done by each members  → Chidinma, Isla, Kaye: UI mockup + storyboard sequence  → Marcus (backup: Chih, Reimark): Backlog  → Chih, Reimark: CRC
 
-# Meeting Minutes
-***
-
-## Feb 6, 2024
+## Feb 13, 2024
 ***
 Participants [Kaye Maranan] [Marcus Kim] [Chih-Hung Wu] [Chidinma Amogu] [Reimark Ronabio] [Isla Medina]
+
+Discussion: 
+- CRCs: Add adapters (Controller?), Change format into a diagram
+- Fragments are contained within a page, but when you go into a new activity it must be passed through a bundle, and an activity is a page
+- Figma: Checking the figma diagram, Mock up needs to be finished before the flow diagram, add blurbs for each screen
+- Product Backlog: Done, looks amazing
+- Assignment One returned by Friday, Project Part 2 is due Friday (4pm)
