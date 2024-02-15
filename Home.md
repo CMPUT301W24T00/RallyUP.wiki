@@ -44,7 +44,8 @@ Result: A colour palette was chosen for the project, until further notice.
 Result: CRC and User Story team has a better understanding on the general layout of how the code will be interacting with each other. Allowing the CRC team for better interpretation of how to set CRC card details.
 - CRC Cards: CRC team discussed how and what the CRC cards would look like
 Result: Plan was made on how to proceed with making CRC cards.
-TO Dos: 
+
+To Dos: 
 1) User Stories to be prioritized and categorized for Product Backlog
 2) Complete CRC Cards of objects and requirements
 
