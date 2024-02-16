@@ -17,3 +17,4 @@
 |Reimark Ronabio|ronabio| 
 
 # Meeting Minutes
+[Here](https://github.com/CMPUT301W24T00/RallyUP/wiki/Meeting-Minutes) are the meeting minute logs
