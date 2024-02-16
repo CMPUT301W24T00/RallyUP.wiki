@@ -10,12 +10,14 @@
 ***
 
 # CRC Cards
+[CMPUT301-CRC.pdf](https://github.com/CMPUT301W24T00/RallyUP/files/14314810/CMPUT301-CRC.pdf)
+
+
 <img width="303" alt="1" src="https://github.com/CMPUT301W24T00/RallyUP/assets/114384790/8f4fb4e2-a808-4cf8-aa2f-54808e3f9995">
 
 <img width="302" alt="2" src="https://github.com/CMPUT301W24T00/RallyUP/assets/114384790/ae4ed7fc-82c6-4b23-92f0-930a79f517d5">
 
 <img width="454" alt="3" src="https://github.com/CMPUT301W24T00/RallyUP/assets/114384790/163f6800-cdbe-422e-b3a2-6bbff8699635">
-m/CMPUT301W24T00/RallyUP/assets/114384790/31c6d211-4c90-48ee-89e5-d3cd665675e2">
 
 <img width="464" alt="4" src="https://github.com/CMPUT301W24T00/RallyUP/assets/114384790/ed5208c3-2154-4e56-92f9-85f755185cb2">
 
