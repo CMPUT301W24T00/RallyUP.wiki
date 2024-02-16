@@ -6,9 +6,3 @@
 <img width="634" alt="Screenshot 2024-02-16 at 12 46 21 AM" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/ed6b09d9-67cf-4eb6-8d0f-13a7f1c5c5a9">
 <img width="481" alt="Screenshot 2024-02-16 at 12 47 02 AM" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/338ece16-5db3-4150-8e64-ba30ca234f5a">
 <img width="556" alt="Screenshot 2024-02-16 at 12 47 22 AM" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/bc9477f8-5cc6-46a2-ae44-43b2ea55e5cf">
-
-***
-
-# Backlog
-* [Kanban Product Backlog](https://github.com/orgs/CMPUT301W24T00/projects/2)
-* [Product Backlog (issues)](https://github.com/CMPUT301W24T00/RallyUP/issues)
