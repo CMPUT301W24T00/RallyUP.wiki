@@ -1,4 +1,12 @@
-Participants [Kaye Maranan] [Marcus Kim] [Chih-Hung Wu] [Chidinma Amogu] [Reimark Ronabio] [Isla Medina]
+Participants 
+|Name|CCID|
+|----|----|
+|Marcus Kim|marcus5|
+|Chidinma Amogu|amogu|
+|Chih-Hung Wu|chihhung|
+|Isla Medina|ismedina|
+|Kaye Maranan|kayecryz|
+|Reimark Ronabio|ronabio| 
 
 Discussion  
 * Project 1 done by everyone  
