@@ -1,5 +1,4 @@
 # Feb 6, 2024 (Kaye)
-***
 Participants 
 Kaye Maranan] [Marcus Kim] [Chih-Hung Wu] [Chidinma Amogu] [Reimark Ronabio] [Isla Medina]
 
@@ -26,7 +25,6 @@ To Dos
 ***
 
 # Feb 08, 2024 (Chih-Hung)
-***
 Participants [Kaye Maranan] [Marcus Kim] [Chih-Hung Wu] [Chidinma Amogu] [Reimark Ronabio] [Isla Medina]
 
 Discussion:
@@ -50,7 +48,6 @@ To Dos:
 
 
 # Feb 13, 2024 (Reimark)
-***
 Participants [Kaye Maranan] [Marcus Kim] [Chih-Hung Wu] [Chidinma Amogu] [Reimark Ronabio] [Isla Medina]
 
 Discussion: 
