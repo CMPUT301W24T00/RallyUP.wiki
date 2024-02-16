@@ -18,3 +18,10 @@
 
 # Meeting Minutes
 [Here](https://github.com/CMPUT301W24T00/RallyUP/wiki/Meeting-Minutes) are the meeting minute logs
+
+
+***
+
+# Project Part 2
+Found [Here](https://github.com/CMPUT301W24T00/RallyUP/wiki/Part-2:-User-Interface-Mockups-and-Storyboard-Sequences) or in Nav Bar
+
