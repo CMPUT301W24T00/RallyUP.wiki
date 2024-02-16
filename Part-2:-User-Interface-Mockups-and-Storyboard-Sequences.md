@@ -10,7 +10,7 @@
 ***
 
 # CRC Cards
-<img width="303" alt="1" src="https://github.co
+<img width="303" alt="1" src="https://github.com/CMPUT301W24T00/RallyUP/assets/114384790/8f4fb4e2-a808-4cf8-aa2f-54808e3f9995">
 
 <img width="302" alt="2" src="https://github.com/CMPUT301W24T00/RallyUP/assets/114384790/ae4ed7fc-82c6-4b23-92f0-930a79f517d5">
 
