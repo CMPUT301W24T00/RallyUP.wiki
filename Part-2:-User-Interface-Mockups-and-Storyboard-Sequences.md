@@ -7,11 +7,10 @@
 
 
 ## Mockups
-<img width="444" alt="Screenshot 2024-02-16 at 12 46 31 AM" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/b469b9e8-269d-4ba7-bc3f-af62572c08be">
-<img width="521" alt="Screenshot 2024-02-16 at 12 45 53 AM" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/df6dd2f5-42a6-40a4-8e93-0ce8c95ad23f">
-<img width="634" alt="Screenshot 2024-02-16 at 12 46 21 AM" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/ed6b09d9-67cf-4eb6-8d0f-13a7f1c5c5a9">
-<img width="481" alt="Screenshot 2024-02-16 at 12 47 02 AM" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/338ece16-5db3-4150-8e64-ba30ca234f5a">
-<img width="556" alt="Screenshot 2024-02-16 at 12 47 22 AM" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/bc9477f8-5cc6-46a2-ae44-43b2ea55e5cf">
+<img width="555" alt="organizer mockup 1" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/ebfa93d3-1b39-4a26-84a8-8a223c1bf0bd">
+<img width="429" alt="organizer mockup 2" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/34972010-4455-406d-9755-4fb5780b2fbe">
+<img width="786" alt="attendee mockup" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/c1630762-a5df-4da4-b3b5-5d48145b5e26">
+<img width="652" alt="admin mockup" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/3ab58cbf-c1ea-4192-8ca6-41f044697590">
 
 
 ***
