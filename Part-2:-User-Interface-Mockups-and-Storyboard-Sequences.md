@@ -7,5 +7,5 @@
 ***
 
 # Backlog
-[Kanban Product Backlog](https://github.com/orgs/CMPUT301W24T00/projects/2)
-[Product Backlog (issues)](https://github.com/CMPUT301W24T00/RallyUP/issues)
+* [Kanban Product Backlog](https://github.com/orgs/CMPUT301W24T00/projects/2)
+* [Product Backlog (issues)](https://github.com/CMPUT301W24T00/RallyUP/issues)
