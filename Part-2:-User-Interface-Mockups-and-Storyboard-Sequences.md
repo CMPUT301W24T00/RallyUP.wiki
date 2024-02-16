@@ -21,3 +21,12 @@
 <img width="700" alt="Admin User Story Full" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/397576bb-fd32-4aaf-8ee0-0f396e5b6b51">
 <img width="816" alt="Admin pt 1" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/ceac9974-4f7b-4af7-9748-ab1b0c6a6dbf">
 <img width="759" alt="Admin pt  2" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/9c96eb10-2c86-4d76-9b72-fa0849eaab36">
+
+
+***
+
+
+## Attendee User Story
+<img width="1395" alt="Attendee User Story Full" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/de98bfa0-7ce8-4cb9-9bb1-25c15e5d2d1b">
+<img width="1257" alt="Attendee pt  1" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/ecca5d4c-eb75-4043-8d8d-c5ebf2c3ac41">
+<img width="1254" alt="Attendee pt  2" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/e88e0d1c-ead4-499c-9e85-aaaaeb4938ab">
