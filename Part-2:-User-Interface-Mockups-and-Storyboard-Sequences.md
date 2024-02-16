@@ -11,7 +11,7 @@
 
 # CRC Cards
 ![image](https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/f70216c1-2476-4d55-b1db-b4e7368cd640)
-Full PDF is [Here](https://github.com/CMPUT301W24T00/RallyUP/blob/main/doc/CMPUT301-CRC.pdf)
+Full PDF also in RallyUP Docs, found [Here](https://github.com/CMPUT301W24T00/RallyUP/blob/main/doc/CMPUT301-CRC.pdf)
 
 ***
 
