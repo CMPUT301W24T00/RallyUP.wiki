@@ -23,7 +23,9 @@
 ***
 Participants [Kaye Maranan] [Marcus Kim] [Chih-Hung Wu] [Chidinma Amogu] [Reimark Ronabio] [Isla Medina]
 
-Discussion  → Project 1 done by everyone  → All members submitted assignment 1  → Repo made for Project Part 1  → All questions about marking and etc. go to TA, can be reviewed if submitted before deadline (completed then get suggestions)  → create a milestone for next week’s meeting: Feb 13
+Discussion  
+ > → Project 1 doneby everyone  
+> → All members submitted assignment 1  → Repo made for Project Part 1  → All questions about marking and etc. go to TA, can be reviewed if submitted before deadline (completed then get suggestions)  → create a milestone for next week’s meeting: Feb 13
 
 Project Part 2  → Backlog: kanban and to do items, each card has a unique item that needs to be done/user function per version  → UI mockups, use figma (suggested), design of app, appearance and functionality (resource links shared in chat) + make sure to add description. each screen of app must be displayed [changes can be made in the future, but should generally be the same/accurate to intended product]  → storyboard sequence: stitching screenshots of the mockups and tell story of how to use the app and what to do [user stories must be put in project backlog]  → crc cards: only use for primary main classes (don't need to add views), still need to add adapter views and etc  → UML diagram: object oriented diagrams !! use GitHub and add good commit messages !!
 
