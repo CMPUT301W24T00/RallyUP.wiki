@@ -18,7 +18,6 @@
 
 # Meeting Minutes
 ***
-[Feb 6, 2024](https://github.com/CMPUT301W24T00/RallyUP/wiki/Feb-6,-2024-(Kaye))
 
 ## Feb 6, 2024 (Kaye)
 ***
