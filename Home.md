@@ -23,6 +23,7 @@
 ***
 
 # Project Part 2
-[CRC Cards] (https://github.com/CMPUT301W24T00/RallyUP/wiki/CRC-Cards-(pdf-and-up-close-screenshots)
+
+[CRC Cards](https://github.com/CMPUT301W24T00/RallyUP/wiki/CRC-Cards-(pdf-and-up-close-screenshots))
 Found [Here](https://github.com/CMPUT301W24T00/RallyUP/wiki/Part-2:-User-Interface-Mockups-and-Storyboard-Sequences) or in Nav Bar
 
