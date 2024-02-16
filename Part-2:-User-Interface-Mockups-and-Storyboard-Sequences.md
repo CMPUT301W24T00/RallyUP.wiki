@@ -36,9 +36,9 @@
 
 
 ## Organizer User Story
-<img width="348" alt="org-full" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/c1373299-c737-43fb-ae20-4a9fa7073793">
-<img width="439" alt="org1" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/21e5dcc0-5d15-4620-b54c-ec102f668c18">
-<img width="350" alt="org2" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/2c61c26a-dcaf-4ca9-ab6e-fb9139d37f6f">
-<img width="1003" alt="org3" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/6282f7be-09d7-470b-8877-140f523a2e33">
-<img width="428" alt="org4" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/375d92aa-da60-416a-aafc-8d925054a062">
+<img width="500" alt="org-full" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/c1373299-c737-43fb-ae20-4a9fa7073793">
+<img width="500" alt="org1" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/21e5dcc0-5d15-4620-b54c-ec102f668c18">
+<img width="500" alt="org2" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/2c61c26a-dcaf-4ca9-ab6e-fb9139d37f6f">
+<img width="500" alt="org3" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/6282f7be-09d7-470b-8877-140f523a2e33">
+<img width="500" alt="org4" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/375d92aa-da60-416a-aafc-8d925054a062">
 
