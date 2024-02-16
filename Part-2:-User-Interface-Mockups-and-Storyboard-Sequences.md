@@ -7,6 +7,7 @@
 
 
 ## Mockups
+<img width="826" alt="full screenshot mockup" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/701c5619-3db7-41e8-8c73-911de51fd63a">
 <img width="555" alt="organizer mockup 1" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/ebfa93d3-1b39-4a26-84a8-8a223c1bf0bd">
 <img width="429" alt="organizer mockup 2" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/34972010-4455-406d-9755-4fb5780b2fbe">
 <img width="786" alt="attendee mockup" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/c1630762-a5df-4da4-b3b5-5d48145b5e26">
