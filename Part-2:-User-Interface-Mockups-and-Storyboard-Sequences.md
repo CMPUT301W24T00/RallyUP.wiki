@@ -10,3 +10,6 @@
 ***
 
 [User Storyboard Sequencing](https://www.figma.com/file/S5JSSHaQhrsVzx1bmqtUl3/RallyUP-Mockups?type=design&node-id=34-291&mode=design&t=gCO4drlfStiv4eaP-0)
+## Admin User Story
+<img width="816" alt="Admin pt 1" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/ceac9974-4f7b-4af7-9748-ab1b0c6a6dbf">
+<img width="759" alt="Admin pt  2" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/9c96eb10-2c86-4d76-9b72-fa0849eaab36">
