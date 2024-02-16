@@ -1,5 +1,3 @@
-## Feb 6, 2024 (Kaye)
-***
 Participants [Kaye Maranan] [Marcus Kim] [Chih-Hung Wu] [Chidinma Amogu] [Reimark Ronabio] [Isla Medina]
 
 Discussion  
