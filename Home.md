@@ -25,4 +25,4 @@
 # Project Part 2
 
 * [CRC Cards](https://github.com/CMPUT301W24T00/RallyUP/wiki/CRC-Cards-(pdf-and-up-close-screenshots))
-* Backlog:[Kanban Product Backlog](https://github.com/orgs/CMPUT301W24T00/projects/2) or [Product Backlog (issues)](https://github.com/CMPUT301W24T00/RallyUP/issues)
+* [Kanban Product Backlog](https://github.com/orgs/CMPUT301W24T00/projects/2) and [Product Backlog (issues)](https://github.com/CMPUT301W24T00/RallyUP/issues)
