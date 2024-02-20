@@ -56,3 +56,49 @@ Discussion:
 - Figma: Checking the figma diagram, Mock up needs to be finished before the flow diagram, add blurbs for each screen
 - Product Backlog: Done, looks amazing
 - Assignment One returned by Friday, Project Part 2 is due Friday (4pm)
+
+
+***
+
+
+# Feb 19, 2024 (Chidinma)
+Participants
+[Kaye Maranan] [Marcus Kim] [Chih-Hung Wu] [Chidinma Amogu] [Reimark Ronabio] [Isla Medina]
+
+**Discussion:**
+- The halfway checkpoint Marcus created in the backlog for project part 2 was approved by Raquib as a good measure of things to be completed for project part 3, with a couple additions of the new part 3 user stories
+- Firebase: Chi created one, Marcus will be setting it up so it's fully prepared for us to connect it to our project
+- Figma: might need to be updated as we consider how to implement the new user stories, will wait for some answers to our clarifying questions before we start updating it so that we do not change more than we need to, the Figma team from part 2 will be responsible for those changes 
+- Removing the login requirement for Administrators and Organizers means that we will now need to implement those two roles the same way we were planning to implement the attendee role: by generating a unique device ID for user's on their first visit to the app, and saving all their information under that unique ID
+- Phase 1: To be completed before our lab meeting on February 27, 2024. Focusing on getting the screens corresponding to each assigned user story functional but not connected to the firebase. Getting the buttons working, and a rough draft of the design running, but dummy variables being used for now.
+- Phase 2: To be completed from February 27 - March 8: Hooking everything up to the firebase, finishing up the final version of the designs, getting the app fully functional, meeting all the user stories criteria, and hooked up to the firebase and updating information accordingly. 
+- Data Setup: We need to make sure all 6 of us are on the same page about how we want to setup/configure our data and how we want the firebase to be formatted
+- QR Codes: The QR Codes should be connected to an event ID, and that event ID would be used to query the firebase for that event ID to pull the event description
+- CRC cards: Take a look at the CRC cards relative to the new part 3 requirements so we can see if any of the objects can be reused/repurposed the CRC cards don't need to change too much, and can match up the UML required for this part as closely as possible
+- Check in with our TA/supervisor Raquib as much as possible throughout this part of the project to ensure we understand what the new user stories require from us, and that we have the best possible understanding of what is expected of us
+- 2 QR Codes are needed: One for checking into the event, and one for sharing the event info. The QR code for checking into the event is generated on event creation, the one for sharing the event is generated the first time the event organizer presses the share icon on the specific event details page.
+- Efficiency: considering whether it would be more beneficial to have each user story tackled individually or by groups. Or whether we should split into three teams to tackle the three different sections (Organizer, Administrator, Attendee) or (Firebase, Design, QR Code, ...) and worry only about the user stories that correspond to our section. 
+- UML Diagrams: Reimark open to doing them after everything is completed as long as we get everything done as early as possible so that he has time to work on it before the deadline
+
+
+**Questions:**
+- Whether or not implementing the geolocation is one of the requirements Raquib is looking for for an "excellent" project?
+- Whether the new part 3 user stories are just things we now have to consider as we complete part 3 or things that must be implemented and functional by the time we are submitting part 3?
+- Can attendees access and share the event info QR codes as they are browsing events?
+- How we should go about setting up the Administrator portion later on in the project with no required sign-in?
+- Do organizers need to be able to attend events? Should the attendee and organizer interfaces be combined?
+
+**TO-DO FOR TUESDAY:**
+- Modify the Figma
+- Determine what we would like the milestones in the app to be
+- **Complete peer review forms by Friday**
+
+**SPECIFIC TO-DO**
+- Marcus: Setting up/preparing the firebase and researching QR Codes so we can figure out how to implement them
+- Kaye: Attendance page and attendee list, the screens/xml of both pages and getting all the needed classes for those pages set up as well
+- Reimark: Implementing the QR Code Scanner
+- Chi: Tracking real time attendance (with a dummy firebase until we get the real one set up and integrated in phase 2) 
+- Isla: Figuring out how we can implement the designs from the Figma in android studio, specifically the backgrounds and the buttons. 
+        Possibly creating a tutorial to show the rest of us how to do it after it is all figured out
+- Chidinma: Getting started with the create events page, looking into the calendar and clock widgets android studio offers for input 
+            selection, and looking into QR Codes along with Marcus.
