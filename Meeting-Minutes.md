@@ -88,12 +88,12 @@ Participants
 - How we should go about setting up the Administrator portion later on in the project with no required sign-in?
 - Do organizers need to be able to attend events? Should the attendee and organizer interfaces be combined?
 
-**TO-DO FOR TUESDAY:**
+**To-Do For Tuesday:**
 - Modify the Figma
 - Determine what we would like the milestones in the app to be
 - **Complete peer review forms by Friday February 23, 4:00pm**
 
-**SPECIFIC TO-DO**
+**Specific To-Do:**
 - Marcus: Setting up/preparing the firebase and researching QR Codes so we can figure out how to implement them.
 - Kaye: Attendance page and attendee list, the screens/xml of both pages and getting all the needed classes for those pages set up as well
 - Reimark: Implementing the QR Code Scanner page.
