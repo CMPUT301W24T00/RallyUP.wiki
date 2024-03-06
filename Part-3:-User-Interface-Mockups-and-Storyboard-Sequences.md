@@ -22,6 +22,7 @@
 ***
 
 # Attendee User Stories (updated)
+<img width="834" alt="attendee-user-story" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/fbce5999-579b-4bd8-868c-4c7e1366ca08">
 <img width="770" alt="attendee1-user-story" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/ef5a1bb2-3b0e-4ff2-85d6-3c2d38d53d71">
 
 ### New User Stories for Project Part 3
