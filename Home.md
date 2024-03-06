@@ -27,3 +27,10 @@
 * [CRC Cards](https://github.com/CMPUT301W24T00/RallyUP/wiki/CRC-Cards-(pdf-and-up-close-screenshots))
 * [Kanban Product Backlog](https://github.com/orgs/CMPUT301W24T00/projects/2) and [Product Backlog (issues)](https://github.com/CMPUT301W24T00/RallyUP/issues)
 * [App Mockups and User Stories (Figma)](https://github.com/CMPUT301W24T00/RallyUP/wiki/Part-2:-User-Interface-Mockups-and-Storyboard-Sequences)
+
+***
+
+# Project Part 3
+* [UML Class Diagram](#)
+* [Kanban Product Backlog](https://github.com/orgs/CMPUT301W24T00/projects/2) and [Product Backlog (issues)](https://github.com/CMPUT301W24T00/RallyUP/issues)
+* [App Mockups and User Stories (Figma)](#)
