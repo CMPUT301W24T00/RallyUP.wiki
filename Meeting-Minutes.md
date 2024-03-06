@@ -168,7 +168,7 @@ Participants
 - No need to update the CRC cards, for this part we just need to create a UML diagram that’s fully reflective of everything we have implemented in the code
 - Make sure to give Raquib access to the UML diagram, screenshots and a link to the original document in Draw.io or wherever application we’re using to make it, and make sure we give him access from that link
 
-** To Dos **
+**To-Dos:**
 - Update Product backlog with part 3 user stories
 - Update Figma to reflect the changes that were made to accommodate the new user stories
 - Create UML Diagram for project
