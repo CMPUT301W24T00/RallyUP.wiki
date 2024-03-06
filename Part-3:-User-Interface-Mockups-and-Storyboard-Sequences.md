@@ -16,7 +16,7 @@
 <img width="627" alt="organizer1-user-story" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/ed2090bd-c079-485d-a299-df2197e94f00">
 <img width="311" alt="organizer2-user-story " src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/29967de2-9c08-461a-b505-e1c078e0735b">
 
-*New User Story for Project Part 3*
+### New User Story for Project Part 3
 <img width="714" alt="organizer-new-user-story" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/0e7a5b0f-0cc9-4b94-9b95-cb64f7fa6586">
 
 ***
@@ -24,7 +24,7 @@
 # Attendee User Stories (updated)
 <img width="770" alt="attendee1-user-story" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/ef5a1bb2-3b0e-4ff2-85d6-3c2d38d53d71">
 
-*New User Stories for Project Part 3*
+### New User Stories for Project Part 3
 <img width="832" alt="attendee2-user-story" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/f6fa46e8-d4a7-47b1-91f9-628bac276e74">
 <img width="852" alt="attendee3-user-story" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/38473c57-0007-4be6-9a4a-b6b24523a6b7">
 <img width="919" alt="attendee4-user-story" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/57d3e848-412e-4a5f-8168-4c0ebf270818">
