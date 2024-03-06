@@ -165,6 +165,7 @@ Participants
 - Should be okay to not have the UI fully matching the figma for now, the UI should just at least have the same background colour as the figma
 - After part 3 deadline Raquib will reach out to us all to find a good time for a meeting (either online or in person) that will be about 40 - 45 minutes where he asks about our product backlog and user stories and we demo exactly how each user story for our halfway checkpoint has been completed in the working application. 
 - We need to make sure we have Unit and intent testing for part 3, UI testing will only be required for part 4
+- Have intent testing for each user story required for the halfway checkpoint, have unit tests for every major class we created
 - No need to update the CRC cards, for this part we just need to create a UML diagram that’s fully reflective of everything we have implemented in the code
 - Make sure to give Raquib access to the UML diagram, screenshots and a link to the original document in Draw.io or wherever application we’re using to make it, and make sure we give him access from that link
 
