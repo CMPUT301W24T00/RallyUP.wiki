@@ -147,3 +147,29 @@ Update UI mockups
 Update Project Backlogs
 DO TEST CASES AHEAD OF TIME
 Documentation should have HEADER COMMENT for each Method and Class
+
+***
+
+Meeting Minutes
+
+# March 05, 2024 (Chidinma)
+
+Participants
+[Kaye Maranan] [Marcus Kim] [Chih-Hung Wu] [Chidinma Amogu] [Reimark Ronabio] [Isla Medina]
+
+**Discussion:**
+- Project part 3 deadline is Friday, please try to get as much done as possible by wednesday so Raquib is able to check it over and give us feedback before the due date
+- Marcus has made a controller object for the firebase, tutorials on how to use the controller can be readily found on stack overflow
+- No need to get any administrator user stories done for part 3 because it is not part of our halfway checkpoint
+- Marking is going to be a lot more particular on Raquib’s part for part 3 as per request of the professor, so make sure everything is clean and to the best standards
+- Should be okay to not have the UI fully matching the figma for now, the UI should just at least have the same background colour as the figma
+- After part 3 deadline Raquib will reach out to us all to find a good time for a meeting (either online or in person) that will be about 40 - 45 minutes where he asks about our product backlog and user stories and we demo exactly how each user story for our halfway checkpoint has been completed in the working application. 
+- We need to make sure we have Unit and intent testing for part 3, UI testing will only be required for part 4
+- No need to update the CRC cards, for this part we just need to create a UML diagram that’s fully reflective of everything we have implemented in the code
+- Make sure to give Raquib access to the UML diagram, screenshots and a link to the original document in Draw.io or wherever application we’re using to make it, and make sure we give him access from that link
+
+** To Dos **
+- Update Product backlog with part 3 user stories
+- Update Figma to reflect the changes that were made to accommodate the new user stories
+- Create UML Diagram for project
+- Get the full functionality for all the user stories included in the halfway checkpoint done
