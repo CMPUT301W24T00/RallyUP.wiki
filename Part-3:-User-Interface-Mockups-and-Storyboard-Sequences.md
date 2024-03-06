@@ -24,12 +24,13 @@
 # Attendee User Stories (updated)
 <img width="752" alt="Screenshot 2024-03-06 at 12 41 49 PM" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/41f369c0-2d6a-4d83-937a-3988007004b4">
 <img width="904" alt="Screenshot 2024-03-06 at 12 43 22 PM" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/4eafc6d4-522e-4f7d-b1e7-1731a2c2f31f">
+<img width="800" alt="Screenshot 2024-03-06 at 12 42 00 PM" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/d65a2f52-0e32-4ae8-9ad1-85904f0465ce">
 
 ### New User Stories for Project Part 3
 <img width="832" alt="attendee2-user-story" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/f6fa46e8-d4a7-47b1-91f9-628bac276e74">
 <img width="852" alt="attendee3-user-story" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/38473c57-0007-4be6-9a4a-b6b24523a6b7">
 <img width="919" alt="attendee4-user-story" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/57d3e848-412e-4a5f-8168-4c0ebf270818">
-<img width="230" alt="Screenshot 2024-03-06 at 12 42 00 PM" src="https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/d65a2f52-0e32-4ae8-9ad1-85904f0465ce">
+
 
 ***
 
