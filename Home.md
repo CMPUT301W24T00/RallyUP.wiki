@@ -31,6 +31,6 @@
 ***
 
 # Project Part 3
-* [UML Class Diagram, not done yet](#)
+* [UML Class Diagram](#) [Not Done Yet]
 * [Kanban Product Backlog](https://github.com/orgs/CMPUT301W24T00/projects/2) and [Product Backlog (issues)](https://github.com/CMPUT301W24T00/RallyUP/issues)
 * [App Mockups and User Stories (Figma)](#)
