@@ -36,6 +36,4 @@
 ## Updates for Part 3
 * [Kanban Product Backlog](https://github.com/orgs/CMPUT301W24T00/projects/2) and [Product Backlog (issues)](https://github.com/CMPUT301W24T00/RallyUP/issues)
 * [UML Class Diagram](#) [Not Done Yet]
-* [Kanban Product Backlog](https://github.com/orgs/CMPUT301W24T00/projects/2) and [Product Backlog (issues)](https://github.com/CMPUT301W24T00/RallyUP/issues)
 * [App Mockups and User Stories (Figma)](#)
-* Sprint Planning: Done within [meeting minutes](#), tasks to be done in each sprint indicated with "Sprint Planning" and following jot points
