@@ -129,10 +129,10 @@ Participants
 - Will be more strict for Project Part 3 - THERE ARE A LOT OF DELIVERABLES
 - IT’S THE RUBRIC THAT’S VERY SPECIFIC - SO continually ask Raquib for feedbacks
 
-## Due Dates
-MARCH 8TH - COMING UP SOON
-March 6th - REVIEW DEADLINE for Raquib to properly and thoroughly go through it.
-March 7th - 8th - LATEST *It’s ok if something’s incomplete, give a majority of it.*
+**Due Dates**
+* MARCH 8TH - COMING UP SOON
+* March 6th - REVIEW DEADLINE for Raquib to properly and thoroughly go through it.
+* March 7th - 8th - LATEST *It’s ok if something’s incomplete, give a majority of it.
 
 ### **[Sprint Planning] To-Dos:**
 - Add new User Stories to Figma Story Board.
