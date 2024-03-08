@@ -65,7 +65,7 @@ Discussion:
 Participants
 [Kaye Maranan] [Marcus Kim] [Chih-Hung Wu] [Chidinma Amogu] [Reimark Ronabio] [Isla Medina]
 
-**Discussion:**
+### **Sprint Discussion:**
 - The halfway checkpoint Marcus created in the backlog for project part 2 was approved by Raquib as a good measure of things to be completed for project part 3, with a couple additions of the new part 3 user stories.
 - Firebase: Chi created one, Marcus will be setting it up so it's fully prepared for us to connect it to our project.
 - Figma: might need to be updated as we consider how to implement the new user stories, will wait for some answers to our clarifying questions before we start updating it so that we do not change more than we need to, the Figma team from part 2 will be responsible for those changes.
@@ -114,7 +114,7 @@ Participants
 [Reimark Ronabio](mailto:ronabio@ualberta.ca)
 [Isla Medina](mailto:ismedina@ualberta.ca)
 
-**Discussion**
+### **Sprint Discussion:**
 - Project Part 2 - Full points, Love the WIKI and that IT’S UPDATED
 - PROJECT BACKLOG IS REALLY GOOD! - Stood out
 - Everything else is REALLY GOOD!
@@ -149,7 +149,7 @@ Participants
 Participants
 [Kaye Maranan] [Marcus Kim] [Chih-Hung Wu] [Chidinma Amogu] [Reimark Ronabio] [Isla Medina]
 
-**Discussion:**
+### **Sprint Discussion:**
 - Project part 3 deadline is Friday, please try to get as much done as possible by wednesday so Raquib is able to check it over and give us feedback before the due date
 - Marcus has made a controller object for the firebase, tutorials on how to use the controller can be readily found on stack overflow
 - No need to get any administrator user stories done for part 3 because it is not part of our halfway checkpoint
@@ -174,7 +174,7 @@ Participants
 Participants
 [Kaye Maranan] [Marcus Kim] [Chih-Hung Wu] [Chidinma Amogu] [Reimark Ronabio] [Isla Medina]
 
-**Discussion:**
+### **Sprint Discussion:**
 - Figma and Project Backlog are updated and complete for this project part
 - Solved the issues of uploading photos into Firebase in the correct orientation
 - Milestones is in progress
