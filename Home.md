@@ -36,7 +36,7 @@
 ## Updates for Part 3
 * [Kanban Product Backlog](https://github.com/orgs/CMPUT301W24T00/projects/2) and [Product Backlog (issues)](https://github.com/CMPUT301W24T00/RallyUP/issues)
 * [UML Class Diagram](#) [Not Done Yet]
-* [App Mockups and User Stories (Figma)](#)
+* [App Mockups and User Stories (Figma)](https://github.com/CMPUT301W24T00/RallyUP/wiki/Part-3:-User-Interface-Mockups-and-Storyboard-Sequences)
 
 
 > Code Base of Prototype:
