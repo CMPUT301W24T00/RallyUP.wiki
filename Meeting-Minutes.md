@@ -1,4 +1,4 @@
-# Feb 6, 2024 (Kaye)
+# Feb 6, 2024 (Kaye) [Start: Project Part 2]
 Participants 
 Kaye Maranan] [Marcus Kim] [Chih-Hung Wu] [Chidinma Amogu] [Reimark Ronabio] [Isla Medina]
 
@@ -47,7 +47,7 @@ To Dos:
 ***
 
 
-# Feb 13, 2024 (Reimark)
+# Feb 13, 2024 (Reimark) [Last: Project Part 2]
 Participants [Kaye Maranan] [Marcus Kim] [Chih-Hung Wu] [Chidinma Amogu] [Reimark Ronabio] [Isla Medina]
 
 Discussion: 
@@ -61,7 +61,7 @@ Discussion:
 ***
 
 
-# Feb 19, 2024 (Chidinma)
+# Feb 19, 2024 (Chidinma) [Start: Project Part 3]
 Participants
 [Kaye Maranan] [Marcus Kim] [Chih-Hung Wu] [Chidinma Amogu] [Reimark Ronabio] [Isla Medina]
 
@@ -167,3 +167,24 @@ Participants
 - Update Figma to reflect the changes that were made to accommodate the new user stories
 - Create UML Diagram for project
 - Get the full functionality for all the user stories included in the halfway checkpoint done
+
+***
+
+# March 6, 2024 (Kaye) [Last: Project Part 3]
+
+Participants
+[Kaye Maranan] [Marcus Kim] [Chih-Hung Wu] [Chidinma Amogu] [Reimark Ronabio] [Isla Medina]
+
+**Discussion:**
+- Figma and Project Backlog are updated and complete for this project part
+- Solved the issues of uploading photos into Firebase in the correct orientation
+- Milestones is in progress
+- QRScanner works, just need to fix some appearance issues, sends a Toast message when scanned
+- Testing and connecting activities to Firebase is in progress
+
+**To-Dos:**
+- Finish integration of Firebase into the app
+- Complete the UI for organizers and attendees as soon as possible
+- Keep working on the QRScanner, fix orientation on the scanning
+- Create UML Diagram for project
+- Start unit testing and javadocs as soon as possible
