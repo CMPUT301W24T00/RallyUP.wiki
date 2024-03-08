@@ -87,7 +87,7 @@ Participants
 - How we should go about setting up the Administrator portion later on in the project with no required sign-in?
 - Do organizers need to be able to attend events? Should the attendee and organizer interfaces be combined?
 
-**[Sprint Planning] To-Dos:**
+### **[Sprint Planning] To-Dos:**
 **To-Do For Tuesday:**
 - Modify the Figma
 - Determine what we would like the milestones in the app to be
@@ -134,7 +134,7 @@ MARCH 8TH - COMING UP SOON
 March 6th - REVIEW DEADLINE for Raquib to properly and thoroughly go through it.
 March 7th - 8th - LATEST *It’s ok if something’s incomplete, give a majority of it.*
 
-**[Sprint Planning] To-Dos:**
+### **[Sprint Planning] To-Dos:**
 - Add new User Stories to Figma Story Board.
 - Do the Main Project merge and branching
 - Update UI mockups
@@ -161,7 +161,7 @@ Participants
 - No need to update the CRC cards, for this part we just need to create a UML diagram that’s fully reflective of everything we have implemented in the code
 - Make sure to give Raquib access to the UML diagram, screenshots and a link to the original document in Draw.io or wherever application we’re using to make it, and make sure we give him access from that link
 
-**[Sprint Planning] To-Dos:**
+### **[Sprint Planning] To-Dos:**
 - Update Product backlog with part 3 user stories
 - Update Figma to reflect the changes that were made to accommodate the new user stories
 - Create UML Diagram for project
@@ -181,7 +181,7 @@ Participants
 - QRScanner works, just need to fix some appearance issues, sends a Toast message when scanned
 - Testing and connecting activities to Firebase is in progress
 
-**[Sprint Planning] To-Dos:**
+### **[Sprint Planning] To-Dos:**
 - Finish integration of Firebase into the app
 - Complete the UI for organizers and attendees as soon as possible
 - Keep working on the QRScanner, fix orientation on the scanning
