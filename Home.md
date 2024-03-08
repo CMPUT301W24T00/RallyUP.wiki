@@ -37,13 +37,3 @@
 * [Kanban Product Backlog](https://github.com/orgs/CMPUT301W24T00/projects/2) and [Product Backlog (issues)](https://github.com/CMPUT301W24T00/RallyUP/issues)
 * [UML Class Diagram](https://drive.google.com/file/d/1-Nwrts099Knh3katu5hBuEDTvrpdVNS3/view) [Not Done Yet]
 * [App Mockups and User Stories (Figma)](https://github.com/CMPUT301W24T00/RallyUP/wiki/Part-3:-User-Interface-Mockups-and-Storyboard-Sequences)
-
-
-> Code Base of Prototype:
-> Your source code will be inspected. The code should conform to some consistent coding convention. Your prototype should provide something tangible to the user, supporting about half the requirements. Maintain the source code in your source repository.
-
-> Code Documentation:
-> For each source code file, you should have a brief introductory comment describing its purpose or role within the application or a design pattern, as well as any currently outstanding issues. Provide Javadoc interface documentation for your model classes and their public methods (at least).
-
-> Sprint Planning and Reviews:
-> Maintain a record of what user stories are planned for each weekly sprint at its start, including who is to work on them. For each intermediate week, in the lab, have a sprint review with your TA mentor and all team members present to review the completed user stories.
