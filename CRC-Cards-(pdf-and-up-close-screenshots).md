@@ -1,3 +1,9 @@
+
+## Revised for Project Part 3 (TA Feedback)
+* [CRC Cards (Source Link)](https://drive.google.com/file/d/1lmnZSZRfQMZI5NVJmEv6LwJ3HWLJzcog/view)
+
+***
+
 <img width="530" alt="full" src="https://github.com/CMPUT301W24T00/RallyUP/assets/114384790/88cc1abd-ee99-4abf-b0a7-01979c8ac91d">
 
 <img width="561" alt="1" src="https://github.com/CMPUT301W24T00/RallyUP/assets/114384790/f5d918d3-4816-4a0e-9ba4-b3d666b5b9b3">
@@ -17,8 +23,6 @@
 <img width="254" alt="8" src="https://github.com/CMPUT301W24T00/RallyUP/assets/114384790/ccc45b94-ca39-4263-987b-790570de016e">
 
 <img width="550" alt="9" src="https://github.com/CMPUT301W24T00/RallyUP/assets/114384790/2a07da49-b047-4325-90b7-73eedb578031">
-
-
 
 
 Full PDF also in RallyUP Docs, found [Here](https://github.com/CMPUT301W24T00/RallyUP/blob/main/doc/CMPUT301-CRC.pdf)
