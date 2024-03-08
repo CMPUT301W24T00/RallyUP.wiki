@@ -32,10 +32,10 @@
 
 # Project Part 3
 * TA Feedback: Added the source file for the CRC cards to the CRC cards wiki page, link [here](https://drive.google.com/file/d/1lmnZSZRfQMZI5NVJmEv6LwJ3HWLJzcog/view?usp=sharing) or above in the CRC Cards page.
-* Sprint Planning: Done within [meeting minutes](#), tasks to be done in each sprint indicated with "Sprint Planning" and following jot points
+* Sprint Planning: Done within [meeting minutes](https://github.com/CMPUT301W24T00/RallyUP/wiki/Meeting-Minutes), tasks to be done in each sprint indicated with "Sprint Planning" and following jot points
 ## Updates for Part 3
 * [Kanban Product Backlog](https://github.com/orgs/CMPUT301W24T00/projects/2) and [Product Backlog (issues)](https://github.com/CMPUT301W24T00/RallyUP/issues)
-* [UML Class Diagram](#) [Not Done Yet]
+* [UML Class Diagram](https://drive.google.com/file/d/1-Nwrts099Knh3katu5hBuEDTvrpdVNS3/view) [Not Done Yet]
 * [App Mockups and User Stories (Figma)](https://github.com/CMPUT301W24T00/RallyUP/wiki/Part-3:-User-Interface-Mockups-and-Storyboard-Sequences)
 
 
