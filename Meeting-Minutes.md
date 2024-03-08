@@ -80,7 +80,6 @@ Participants
 - Efficiency: considering whether it would be more beneficial to have each user story tackled individually or by groups. Or whether we should split into three teams to tackle the three different sections (Organizer, Administrator, Attendee) or (Firebase, Design, QR Code, ...) and worry only about the user stories that correspond to our section. 
 - UML Diagrams: Reimark open to doing them after everything is completed as long as we get everything done as early as possible so that he has time to work on it before the deadline.
 
-
 **Questions:**
 - Whether or not implementing the geolocation is one of the requirements Raquib is looking for for an "excellent" project?
 - Whether the new part 3 user stories are just things we now have to consider as we complete part 3 or things that must be implemented and functional by the time we are submitting part 3?
@@ -88,6 +87,7 @@ Participants
 - How we should go about setting up the Administrator portion later on in the project with no required sign-in?
 - Do organizers need to be able to attend events? Should the attendee and organizer interfaces be combined?
 
+**[Sprint Planning] To-Dos:**
 **To-Do For Tuesday:**
 - Modify the Figma
 - Determine what we would like the milestones in the app to be
@@ -124,18 +124,17 @@ Participants
 - SUGGESTION: Have a main project then merge.
 - Main branch has a project, and EVERYONE has a branch from this MAIN BRANCH.
 - Some people do BRANCHES per USER STORY, and implement them, once the branch is merged into the MAIN it automatically deletes it.
-
-MARCH 8TH - COMING UP SOON
-March 6th - REVIEW DEADLINE for Raquib to properly and thoroughly go through it.
-March 7th - 8th - LATEST
-*It’s ok if something’s incomplete, give a majority of it.*
-
 - CRC can change - UML must be consistent (Use Draw.io since it’s one of the best ones)
 - Don’t forget new User Stories to Figma.
 - Will be more strict for Project Part 3 - THERE ARE A LOT OF DELIVERABLES
 - IT’S THE RUBRIC THAT’S VERY SPECIFIC - SO continually ask Raquib for feedbacks
 
-**To Dos**
+## Due Dates
+MARCH 8TH - COMING UP SOON
+March 6th - REVIEW DEADLINE for Raquib to properly and thoroughly go through it.
+March 7th - 8th - LATEST *It’s ok if something’s incomplete, give a majority of it.*
+
+**[Sprint Planning] To-Dos:**
 - Add new User Stories to Figma Story Board.
 - Do the Main Project merge and branching
 - Update UI mockups
@@ -162,7 +161,7 @@ Participants
 - No need to update the CRC cards, for this part we just need to create a UML diagram that’s fully reflective of everything we have implemented in the code
 - Make sure to give Raquib access to the UML diagram, screenshots and a link to the original document in Draw.io or wherever application we’re using to make it, and make sure we give him access from that link
 
-**To-Dos:**
+**[Sprint Planning] To-Dos:**
 - Update Product backlog with part 3 user stories
 - Update Figma to reflect the changes that were made to accommodate the new user stories
 - Create UML Diagram for project
@@ -182,7 +181,7 @@ Participants
 - QRScanner works, just need to fix some appearance issues, sends a Toast message when scanned
 - Testing and connecting activities to Firebase is in progress
 
-**To-Dos:**
+**[Sprint Planning] To-Dos:**
 - Finish integration of Firebase into the app
 - Complete the UI for organizers and attendees as soon as possible
 - Keep working on the QRScanner, fix orientation on the scanning
