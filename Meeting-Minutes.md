@@ -187,3 +187,20 @@ Participants
 - Keep working on the QRScanner, fix orientation on the scanning
 - Create UML Diagram for project
 - Start unit testing and javadocs as soon as possible
+
+# March 19, 2024 (Marcus)
+
+Participants
+[Kaye Maranan] [Marcus Kim] [Chih-Hung Wu] [Chidinma Amogu] [Reimark Ronabio] [Isla Medina]
+
+### **Sprint Discussion:**
+- Finished most xml pages
+- Test cases were created for existing code from project part 3
+- Finished unfinished functionality from the Firebase
+- Progress bar is updated
+- Scanning QR codes leads to the event details page
+
+### **[Sprint Planning] To-Dos:**
+- Working on the admin functionality
+- Finishing remaining admin xml pages
+- Set next in-person work meeting for _______
