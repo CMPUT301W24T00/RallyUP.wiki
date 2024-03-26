@@ -204,3 +204,24 @@ Participants
 - Working on the admin functionality
 - Finishing remaining admin xml pages
 - Set next in-person work meeting for _______
+
+---
+
+# March 26, 2024 (Kaye)
+
+Participants
+[Kaye Maranan] [Chih-Hung Wu] [Chidinma Amogu] [Reimark Ronabio]
+
+### **[Sprint Planning] To-Dos:**
+- Actually be able to scan QR code
+- @ Chih - use google api for heat map
+- make sure profile pictures are there (just do default and not super detailed), can concat
+- April 5th midnight for Raquib review
+
+## Demo information (demo marked heavily):
+- make sure to bring hdmi port
+- simultaneous organizer and admin users for the presentation
+- presentation is 10 minutes in front of everyone
+- all about the application
+
+### **[Sprint Planning] To-Dos:**
