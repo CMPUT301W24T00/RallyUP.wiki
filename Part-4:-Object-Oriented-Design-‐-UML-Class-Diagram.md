@@ -2,4 +2,4 @@
 * [UML Class Diagram (PDF on GitHub)](https://github.com/CMPUT301W24T00/RallyUP/blob/main/doc/RallyUP-UML-part-4.pdf)
 ***
 HD Quality Versions Above ^
-![RallyUP-UMLpt4pic drawio](https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/d4265bdd-1c4c-4e5c-b78e-23ef6423a1ed)
+![RallyUP-UMLP4 drawio](https://github.com/CMPUT301W24T00/RallyUP/assets/60988548/edbcba99-7e18-42b9-a843-5fdd6ee3beb0)
