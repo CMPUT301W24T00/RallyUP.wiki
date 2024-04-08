@@ -35,7 +35,7 @@
 * Sprint Planning: Done within [meeting minutes](https://github.com/CMPUT301W24T00/RallyUP/wiki/Meeting-Minutes#feb-19-2024-chidinma-start-project-part-3), tasks to be done in each sprint indicated with "Sprint Planning" and following jot points
 ## Updates for Part 3
 * [Kanban Product Backlog](https://github.com/orgs/CMPUT301W24T00/projects/2) and [Product Backlog (issues)](https://github.com/CMPUT301W24T00/RallyUP/issues)
-* [UML Class Diagram](https://github.com/CMPUT301W24T00/RallyUP/wiki/Object-Oriented-Design-%E2%80%90-UML-Class-Diagram)
+* [UML Class Diagram](https://github.com/CMPUT301W24T00/RallyUP/wiki/Part-3:-Object-Oriented-Design-%E2%80%90-UML-Class-Diagram)
 * [App Mockups and User Stories (Figma)](https://github.com/CMPUT301W24T00/RallyUP/wiki/Part-3:-User-Interface-Mockups-and-Storyboard-Sequences)
 
 ***
