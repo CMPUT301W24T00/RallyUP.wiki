@@ -42,7 +42,7 @@
 
 # Project Part 4
 
-* TA Feedback and fixes to issues found [here](#)
+* TA Feedback and fixes to issues found [here](https://github.com/CMPUT301W24T00/RallyUP/wiki/TA-Feedback)
 * Sprint Planning: Done within [meeting minutes](https://github.com/CMPUT301W24T00/RallyUP/wiki/Meeting-Minutes#march-12-2024-reimark-start-project-part-4), tasks to be done in each sprint indicated with "Sprint Planning" and following jot points
 ## Updates for Part 4
 * [Kanban Product Backlog](https://github.com/orgs/CMPUT301W24T00/projects/2) and [Product Backlog (issues)](https://github.com/CMPUT301W24T00/RallyUP/issues)
