@@ -104,6 +104,7 @@ Participants
             selection, and looking into QR Codes along with Marcus.
 
 ***
+
 # Feb 27, 2024 (Chih-Hung)
 
 Participants
@@ -188,8 +189,33 @@ Participants
 - Create UML Diagram for project
 - Start unit testing and javadocs as soon as possible
 
-# March 19, 2024 (Marcus)
+***
 
+# March 12, 2024 (Reimark) [Start: Project Part 4]
+Participants [Kaye Maranan] [Marcus Kim] [Chih-Hung Wu] [Chidinma Amogu] [Reimark Ronabio] [Isla Medina]
+
+### **Sprint Discussion:**
+- Admin: kaye/isla: ui layout + some admin user stories
+- Attendee: Chih: auto generated image, upload profile. marcus/chidinma: profile details in firebase
+- Organizer: chih: heatmap, geolocation
+- Unit Testing: individuals shoud be responsible for creating unit tests for their classes,  reimark will create any intent related tests
+- figure out unit testing for firestore (async issues)
+- Firebase: marcus/chidinma doing general firebase implementation
+- Notifcations: chih
+- Documentation: reimark: java docs and html
+- Clarifications: only two QR codes, the register QR code (event details) and the check in (attendance) QR code
+
+### **[Sprint Planning] To-Dos:**
+- marcus: finish the firebase related stuff from part three
+- chidinma: qr scanner related stuff, tracking check ins
+- chih: maybe gradle (push notification otherwise) + progress bar
+- reimark: add javadocs and create the javadoc html
+- kaye: admin xml's
+- isla: fixing/tweaking ui + admin stuff
+
+***
+
+# March 19, 2024 (Marcus)
 Participants
 [Kaye Maranan] [Marcus Kim] [Chih-Hung Wu] [Chidinma Amogu] [Reimark Ronabio] [Isla Medina]
 
@@ -203,9 +229,9 @@ Participants
 ### **[Sprint Planning] To-Dos:**
 - Working on the admin functionality
 - Finishing remaining admin xml pages
-- Set next in-person work meeting for _______
+- Set next in-person work meeting
 
----
+***
 
 # March 26, 2024 (Kaye)
 
@@ -216,7 +242,7 @@ Participants
 - Actually be able to scan QR code
 - @ Chih - use google api for heat map
 - make sure profile pictures are there (just do default and not super detailed), can concat
-- April 5th midnight for Raquib review
+- April 5th midnight for Raquib Review
 
 ## Demo information (demo marked heavily):
 - make sure to bring hdmi port
@@ -224,4 +250,21 @@ Participants
 - presentation is 10 minutes in front of everyone
 - all about the application
 
+***
+
+# March 2, 2024 (Isla)
+
+Participants
+[Kaye Maranan] [Marcus Kim] [Chih-Hung Wu] [Chidinma Amogu] [Reimark Ronabio] [Isla Medina]
+
+### **Sprint Discussion:**
+- heatmap, notifications and admin sections of the user stories still needed to be completed
+- refresh button was sufficient for organizer's view of all attendees and updating the attendee's browse events
+- QR codes only need to work in app
+- sharing should be implemented for event details and check in QR code
+
 ### **[Sprint Planning] To-Dos:**
+- work through the Admin tasks still unfinished (browsing images, delete profiles, delete images and delete events)
+- finish working on the notifications and heatmaps
+- solve any issues with firestore and delete all when able to
+- plannng an in person meet up time to work on the app (thursday)
